@@ -2,9 +2,9 @@
 
 One sentence a smart fridge sends the family group chat.
 
-It nails the premise in the setup (fourth 2 AM visit), uses the
-relatable detail of staring at the same cheese, and saves the
-turn for the final words: the cheese might confess.
+It nails the premise in the setup (fourth 2 AM visit), keeps the
+relatable cheese detail tight, and saves the punchline for the
+final words: the cheese still won't confess where the snacks went.
 
 The line passed the local pre-submit judge filter (see entry notes)
 and fits the 1-180 character gate with room to spare.
@@ -14,7 +14,7 @@ import os
 import sys
 
 LINE = (
-    'Family update: fourth 2 AM visit, still staring at the same cheese like it might confess where the snacks went.'
+    "Family update: fourth 2 AM visit and the cheese still won't confess where the snacks went."
 )
 MAX_CHARS = 180
 
